@@ -29,7 +29,7 @@ jobs:
           push: true
           cache-from: type=gha
           cache-to: type=gha,mode=max
+          # ghcr requires a lowercase repo name (github.repository is LawiK974/nextcloud)
           tags: |
-            # ghcr requires a lowercase repo name; github.repository is LawiK974/nextcloud
             ghcr.io/lawik974/nextcloud:35.0.3-apache
             ghcr.io/lawik974/nextcloud:latest
