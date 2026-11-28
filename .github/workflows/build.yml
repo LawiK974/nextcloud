@@ -30,5 +30,6 @@ jobs:
           cache-from: type=gha
           cache-to: type=gha,mode=max
           tags: |
-            ghcr.io/${{ github.repository }}:35.0.3-apache
-            ghcr.io/${{ github.repository }}:latest
+            # ghcr requires a lowercase repo name; github.repository is LawiK974/nextcloud
+            ghcr.io/lawik974/nextcloud:35.0.3-apache
+            ghcr.io/lawik974/nextcloud:latest
