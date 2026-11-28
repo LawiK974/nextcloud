@@ -25,6 +25,8 @@ jobs:
       - uses: docker/build-push-action@v6
         with:
           context: .
+          # build-push-action defaults to Dockerfile
+          file: Containerfile
           platforms: linux/amd64,linux/arm64
           push: true
           cache-from: type=gha
